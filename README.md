@@ -1,5 +1,7 @@
 # Three-Arm Randomised Trial: Efficacy, Safety and Repeated-Measures Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097494.svg)](https://doi.org/10.5281/zenodo.25097494)
+
 A reproducible R workflow for a **three-arm, dose-ranging randomised controlled trial** (control, low dose, high dose; `n = 150`, 50 per arm). It is demonstrated on an ICU trial of an oral vasopressor-sparing adjunct in septic shock, with vasopressor weaning as the primary endpoint.
 
 > **Data notice:** Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.
