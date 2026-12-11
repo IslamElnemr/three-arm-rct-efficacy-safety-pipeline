@@ -1,0 +1,4 @@
+"Outcome","Control","Low dose","High dose","P_overall_KW","P_low_vs_control_Holm","P_high_vs_control_Holm"
+"Vasopressor_free_days","5.0 (4.0–6.0)","5.0 (5.0–7.0)","5.0 (5.0–6.0)","0.471","0.544","0.544"
+"Central_line_days","6.0 (5.2–8.0)","6.0 (5.0–8.0)","6.0 (5.0–7.0)","0.585","0.631","0.631"
+"ICU_LOS_days","8.0 (6.0–8.0)","7.0 (6.0–8.0)","7.0 (6.0–8.0)","0.319","0.342","0.272"

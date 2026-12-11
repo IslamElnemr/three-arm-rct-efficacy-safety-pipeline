@@ -1,0 +1,27 @@
+{
+  "title": "Three-Arm Randomised Trial: Efficacy, Safety and Repeated-Measures Pipeline (R)",
+  "description": "Reproducible R pipeline for a three-arm dose-ranging randomised controlled trial: risk ratios and Newcombe risk differences versus control, Cochran-Armitage trend test, Kaplan-Meier and Cox analysis, safety tables and linear mixed-effects models with Holm-adjusted contrasts. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "randomized controlled trial",
+    "dose-response",
+    "risk ratio",
+    "survival analysis",
+    "Cox regression",
+    "linear mixed-effects model",
+    "critical care",
+    "septic shock"
+  ]
+}

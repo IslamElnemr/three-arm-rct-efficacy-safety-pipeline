@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Three-Arm Randomised Trial: Efficacy, Safety and Repeated-Measures Pipeline (R)"
+abstract: "Reproducible R pipeline for a three-arm dose-ranging randomised controlled trial: risk ratios and Newcombe risk differences versus control, Cochran-Armitage trend test, Kaplan-Meier and Cox analysis, safety tables and linear mixed-effects models with Holm-adjusted contrasts."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/three-arm-rct-efficacy-safety-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "randomized controlled trial"
+  - "dose-response"
+  - "risk ratio"
+  - "survival analysis"
+  - "Cox regression"
+  - "linear mixed-effects model"
+  - "critical care"
+  - "septic shock"
